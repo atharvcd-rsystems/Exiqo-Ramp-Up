@@ -1,0 +1,13 @@
+# Python environments and generated files
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Local and editor files
+.DS_Store
+.env
